@@ -1,0 +1,9 @@
+{
+  "name": "beauty-salon-app",
+  "version": "1.0.0",
+  "description": "미장원 - Beauty Salon App",
+  "main": "app.js",
+  "scripts": {
+    "test": "node --test"
+  }
+}
